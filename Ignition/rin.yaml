@@ -1,0 +1,11 @@
+# Rin Workspace Configuration
+target_extensions:
+  - ".cs"
+  - ".xaml"
+  - ".json"
+target_subfolders:
+working_directory: ""
+execution_commands:
+  - "dotnet clean"
+  - "dotnet build"
+  - "dotnet test --no-build"

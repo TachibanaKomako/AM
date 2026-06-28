@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Am/Am.csproj" />
+  <Project Path="Ignition/Ignition.csproj" />
+</Solution>

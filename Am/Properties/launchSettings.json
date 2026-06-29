@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "Am": {
+      "commandName": "Project"
+    },
+    "プロファイル 1": {
+      "commandName": "Project",
+      "commandLineArgs": "c"
+    },
+    "プロファイル 2": {
+      "commandName": "Project",
+      "commandLineArgs": "c"
+    }
+  }
+}

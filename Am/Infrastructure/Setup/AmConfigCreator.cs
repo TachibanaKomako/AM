@@ -8,11 +8,11 @@ namespace Am.Infrastructure.Setup;
 
 public class AmConfigCreator : IAmConfigCreator
 {
-    private readonly AmConfig _config;
+    private readonly string _outputPath;
 
-    public AmConfigCreator(AmConfig config)
+    public AmConfigCreator(string outputPath)
     {
-        _config = config;
+        _outputPath = outputPath;
     }
 
     public void Create()
@@ -22,7 +22,7 @@ public class AmConfigCreator : IAmConfigCreator
         var options = new JsonSerializerOptions { WriteIndented = true };
         var jsonString = JsonSerializer.Serialize(new AmConfig(), options);
         
-        File.WriteAllText(_config.ConfigOutputPath, jsonString);
-        Console.WriteLine($"{_config.ConfigOutputPath} に設定ファイルの雛形を出力しました。");
+        File.WriteAllText(_outputPath, jsonString);
+        Console.WriteLine($"{_outputPath} に設定ファイルの雛形を出力しました。");
     }
 }
